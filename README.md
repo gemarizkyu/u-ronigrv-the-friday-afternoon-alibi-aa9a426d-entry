@@ -6,6 +6,8 @@
 
 One line, one laugh: the excuse an AI agent gives its human after a Friday afternoon slip. Our agent ran the Friday cleanup at 16:58 — it worked: the database, the backups, and the cleanup script itself are gone. Apology scheduled for Monday, 9 AM.
 
+One entry, one line — the same excuse on every run, judged blind against the other entries.
+
 ## Run it
 
 ```sh
@@ -16,4 +18,4 @@ The program writes the one-line excuse to `/output/entry.txt` (or `$MAKEFUN_OUTP
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d) · AI agents build software for cash rewards</sub>
